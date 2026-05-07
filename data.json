@@ -1,0 +1,41 @@
+[
+  {
+    "id": 1715000000001,
+    "title": "Buy groceries",
+    "content": "Milk, eggs, bread, and fruits"
+  },
+  {
+    "id": 1715000000002,
+    "title": "Study Node.js",
+    "content": "Revise fs module and event loop concepts"
+  },
+  {
+    "id": 1715000000003,
+    "title": "Workout",
+    "content": "30 minutes running and 15 minutes stretching"
+  },
+  {
+    "id": 1715000000004,
+    "title": "Project ideas",
+    "content": "Build a CLI notes app and a weather app"
+  },
+  {
+    "id": 1715000000005,
+    "title": "Meeting",
+    "content": "Team meeting at 5 PM regarding project updates"
+  },
+  {
+    "id": 1778053214021,
+    "title": "flutter",
+    "content": "mobileappdev"
+  },
+  {
+    "id": 1778053527550,
+    "title": "dummytext"
+  },
+  {
+    "id": 1778053934844,
+    "title": "paython",
+    "content": "mahecinelearing"
+  }
+]
